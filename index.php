@@ -17,6 +17,7 @@ $result=$conn->query("SELECT * FROM tasks");
         <input type="text" name="task" placeholder="Enter a task" required>
         <button type="submit">Add Task</button>
     </form>
+    #this is php project
 
     <h2>Tasks</h2>
 
